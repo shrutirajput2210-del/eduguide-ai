@@ -1,0 +1,6 @@
+{
+  "name": "EduGuide AI",
+  "description": "An Intelligent Career & Academic Counseling Platform offering stream selection, career recommendations, study planners, learning resources, and an interactive voice-enabled AI counselor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
